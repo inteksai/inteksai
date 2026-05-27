@@ -1,16 +1,33 @@
 # Inteksai
 
-AI automation for 1C platform.
+**AI-автоматизация 1C**
 
-## Products
-- MCP servers for 1C
-- AI programmer for 1C
+Разрабатываем интеллектуальные решения для автоматизации работы с платформой **1С:Предприятие**.
 
-## Stack
-Python, JavaScript, Go, Rust, C++, 1C, MCP
+---
 
-## Status
-Active development.
+## Направления
 
-## Contact
-inteksai@gmail.com
+### MCP-серверы для 1С
+Готовые серверы Model Context Protocol (MCP), которые подключают AI-агентов к вашей 1С — через REST, COM, HTTP-сервисы и прямую работу с базой.
+
+### AI-программист 1С
+ИИ-агент, который проектирует архитектуру, пишет код, формирует ТЗ и сопровождает разработку на 1С. Инструмент для ускорения и автоматизации полного цикла создания конфигураций.
+
+---
+
+## Стек
+
+`Python` `JavaScript` `Go` `Rust` `C++` `1C` `MCP`
+
+---
+
+## Статус
+
+Активная разработка.
+
+---
+
+## Контакты
+
+**Email:** inteksai@gmail.com
