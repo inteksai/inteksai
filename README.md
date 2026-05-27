@@ -1,16 +1,33 @@
-## Hi there 👋
+# Inteksai
 
-<!--
-**inteksai/inteksai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI-автоматизация 1C**
 
-Here are some ideas to get you started:
+Разрабатываем интеллектуальные решения для автоматизации работы с платформой **1С:Предприятие**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Направления
+
+### MCP-серверы для 1С
+Готовые серверы Model Context Protocol (MCP), которые подключают AI-агентов к вашей 1С — через REST, COM, HTTP-сервисы и прямую работу с базой.
+
+### AI-программист 1С
+ИИ-агент, который проектирует архитектуру, пишет код, формирует ТЗ и сопровождает разработку на 1С. Инструмент для ускорения и автоматизации полного цикла создания конфигураций.
+
+---
+
+## Стек
+
+`Python` `JavaScript` `Go` `Rust` `C++` `1C` `MCP`
+
+---
+
+## Статус
+
+Активная разработка.
+
+---
+
+## Контакты
+
+**Email:** inteksai@gmail.com
